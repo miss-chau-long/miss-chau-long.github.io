@@ -2145,5 +2145,17 @@ initVocabFilters();
 renderPills();
 renderGame();
 </script>
+<script>
+(function () {
+  try {
+    var k = /[?&]khongdem=([01])/.exec(location.search);
+    if (k) localStorage.setItem("khong-dem", k[1]);
+    if (location.hostname !== "miss-chau-long.github.io" || localStorage.getItem("khong-dem") === "1") return;
+    if (Date.now() - (Number(sessionStorage.getItem("da-dem")) || 0) < 18e5) return;
+    sessionStorage.setItem("da-dem", Date.now());
+    fetch("https://script.google.com/macros/s/AKfycbxWU7bv7tjqR7JiGYqajwjgcPSf_mT3vSCBVIDV5yyFt2vGFY8fMWrK94GhO1hwDnvH/exec", {method: "POST", mode: "no-cors", credentials: "omit", keepalive: true, body: "miss-chau-long"}).catch(function () {});
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
