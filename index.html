@@ -811,7 +811,12 @@ body.hide-ipa .vi-hint { display: none !important; }
     </div>
   </div>
 </header>
-
+<style>
+.chon-bai{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px 14px;background:#fff;border-bottom:1px solid #e2e8f0}
+.chon-bai a{padding:8px 14px;border-radius:99px;border:2px solid #cbd5e1;color:#1e293b;font-size:.88rem;font-weight:700;text-decoration:none}
+.chon-bai a[aria-current]{background:#1e293b;border-color:#1e293b;color:#fff}
+</style>
+<nav class="chon-bai" aria-label="Chọn bài"><a href="/" aria-current="page">📘 Review term 1 (HK1)</a><a href="/phonics-hk2/">🔤 Phonics HK2 (Unit 9–16)</a></nav>
 <div class="nav-wrap">
   <nav class="nav-tabs">
     <button class="nav-tab active" data-tab="game" onclick="switchTab('game')">🎮 Luyện từng câu (Trò chơi)</button>
